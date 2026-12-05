@@ -1,5 +1,5 @@
 {
-  "name": "Flowise 3 Agentflows (Queue Mode)",
+  "name": "Flowise Agentflows (Queue Mode)",
   "description": "Visual LLM agent builder with Redis queue workers for heavy, parallel runs.",
   "category": "AI/ML",
   "tags": [
@@ -579,5 +579,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "Flowise 3 Agentflows (Queue Mode)"
 }

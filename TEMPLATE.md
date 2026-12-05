@@ -1,10 +1,10 @@
-# Flowise 3 Agentflows (Queue Mode) — Railway template spec
+# Flowise Agentflows (Queue Mode) — Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Flowise 3 Agentflows (Queue Mode)** (version label `3` = Flowise major version; the project tags `flowise@3.x.y` and markets "Flowise 3.0") |
+| Name | **Flowise Agentflows (Queue Mode)** (version label `3` = Flowise major version; the project tags `flowise@3.x.y` and markets "Flowise 3.0") |
 | Description | Visual LLM agent builder with Redis queue workers for heavy, parallel runs. (75 chars) |
 | Category | AI/ML |
 | Tags | flowise, agents, llm, low-code, queue, bullmq, ai |
